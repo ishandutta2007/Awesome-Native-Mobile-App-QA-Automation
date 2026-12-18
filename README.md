@@ -77,6 +77,7 @@ Community-driven, open-source Native Mobile App QA and Automation frameworks, li
 | **[iOS Development Bridge (idb)](https://fbidb.io/)**<br/>`meta/idb` | [![Stars](https://img.shields.io/github/stars/meta/idb?style=social&color=white)](https://github.com/meta/idb/stargazers) | Python, Objective-C | 🍏 iOS (Simulators & Real Devices) | **Meta's Command-Line Automation Tool:** Flexible CLI and companion daemon for automating iOS simulators and physical devices. Handles app installation, video recording, tap/swipe events, and crash log extraction. |
 | **[Kaspresso](https://kasperskylab.github.io/Kaspresso/)**<br/>`KasperskyLab/Kaspresso` | [![Stars](https://img.shields.io/github/stars/KasperskyLab/Kaspresso?style=social&color=white)](https://github.com/KasperskyLab/Kaspresso/stargazers) | Kotlin | 🤖 Android Native | **Modern Kotlin DSL for Android:** Built on top of Espresso and Kakao. Drastically slashes test flakiness with automatic interceptors, robust ADB step execution, and readable fluent DSL syntax. |
 | **[Calabash Android](https://github.com/calabash/calabash-android)**<br/>`calabash/calabash-android` | [![Stars](https://img.shields.io/github/stars/calabash/calabash-android?style=social&color=white)](https://github.com/calabash/calabash-android/stargazers) | Ruby, Cucumber | 🤖 Android Native & Hybrid | **Classic BDD Mobile Automation:** Enables writing user acceptance tests in natural language Gherkin syntax (Cucumber). Widely used in legacy enterprise automation suites. |
+| **[9lives](https://github.com/Quality-Max/9lives-runner)**<br/>`Quality-Max/9lives-runner` | [![Stars](https://img.shields.io/github/stars/Quality-Max/9lives-runner?style=social&color=white)](https://github.com/Quality-Max/9lives-runner) | TypeScript, Playwright Test, Go | 🤖 Android Emulator, 🍏 iOS Simulator, Chromium | **Shared assertions:** Run the same checks against matching controls in web and native apps. The experimental native drivers use Android instrumentation and XCTest without Appium. |
 
 ---
 
@@ -95,6 +96,7 @@ Community-driven, open-source Native Mobile App QA and Automation frameworks, li
 | **Airtest** | Apache-2.0 | Self-Hosted | ✅ iOS, Android, Unity | ⚡⚡ Fast (Vision-based) | ✅ Real Devices & Emulators | ✅ GUI IDE / Python |
 | **Kaspresso** | Apache-2.0 | Self-Hosted | 🤖 Android Only | ⚡⚡⚡ Ultra Fast (Native) | ✅ Real Devices & Emulators | ❌ Kotlin DSL |
 | **Robolectric** | Apache-2.0 | JVM Desktop | 🤖 Android Only | ⚡⚡⚡⚡ Sub-Second JVM | ❌ No Device Needed | ❌ JUnit Coded |
+| **9lives** | Apache-2.0 | Self-hosted | Android Emulator, iOS Simulator, Chromium | Depends on test and target | Experimental drivers tested on virtual devices | TypeScript |
 
 ---
 
